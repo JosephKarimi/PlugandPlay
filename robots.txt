@@ -1,0 +1,18 @@
+# robots.txt for Plug & Play Accessories
+
+# Block admin and API folders from search engines
+User-agent: *
+Disallow: /admin/
+Disallow: /api/
+Disallow: /includes/
+Disallow: /templates/
+Disallow: /assets/
+
+# Allow public pages
+Allow: /index.php
+Allow: /product.php
+Allow: /category.php
+Allow: /checkout.php
+
+# Sitemap location (optional)
+Sitemap: https://yourdomain.com/sitemap.xml

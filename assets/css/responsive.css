@@ -1,0 +1,59 @@
+/* Plug & Play Accessories - Responsive Tweaks */
+
+/* Mobile First Adjustments */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #ff4f8b;
+    padding: 0.5rem 1rem;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  .hero-content {
+    text-align: center;
+    padding: 1.5rem;
+  }
+
+  .featured-products-grid,
+  .about-grid,
+  .contact-grid {
+    display: block;
+  }
+
+  .product-card {
+    margin-bottom: 1.5rem;
+  }
+
+  footer {
+    font-size: 0.9rem;
+  }
+}
+
+/* Tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .featured-products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-grid,
+  .contact-grid {
+    flex-direction: column;
+  }
+}
+
+/* Large Screens */
+@media (min-width: 1025px) {
+  .featured-products-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
